@@ -1,0 +1,5 @@
+{
+  "function1": "function(x) {  var start = Date.now(); while(Date.now() - start < 100);  return x+ 10 ;  }",
+  "function2": "function(x) { return x * x ; }",
+  "interval": 100
+}
